@@ -1,0 +1,50 @@
+{
+  "today": "2027-01-20",
+  "timeline": { "start": "2027-01-04", "end": "2027-04-11" },
+  "projects": [
+    { "id": "thesis", "start": "2027-01-11", "end": "2027-02-26", "delay": 14 },
+    { "id": "portfolio", "start": "2027-01-04", "end": "2027-02-05", "delay": 0 },
+    { "id": "move", "start": "2027-01-25", "end": "2027-02-28", "delay": 7 }
+  ],
+  "tasks": [
+    { "id": "intro", "project": "thesis", "status": "done", "date": "2027-01-18", "hour": 14, "length": 2 },
+    { "id": "interviews", "project": "thesis", "status": "doing", "date": "2027-01-20", "hour": 14, "length": 2 },
+    { "id": "chapter2", "project": "thesis", "status": "todo", "date": null, "hour": null, "length": 1 },
+    { "id": "photos", "project": "portfolio", "status": "done", "date": "2027-01-19", "hour": 16, "length": 1 },
+    { "id": "mockup", "project": "portfolio", "status": "doing", "date": "2027-01-21", "hour": 14, "length": 1.5 },
+    { "id": "cases", "project": "portfolio", "status": "todo", "date": null, "hour": null, "length": 1 },
+    { "id": "movers", "project": "move", "status": "todo", "date": null, "hour": null, "length": 1 },
+    { "id": "power", "project": "move", "status": "todo", "date": null, "hour": null, "length": 1 }
+  ],
+  "events": [
+    { "id": "stats", "kind": "event", "date": "2027-01-18", "hour": 9, "length": 2, "weekly": true },
+    { "id": "seminar", "kind": "event", "date": "2027-01-19", "hour": 10, "length": 2, "weekly": true },
+    { "id": "dentist", "kind": "event", "date": "2027-01-19", "hour": 14, "length": 1, "weekly": false },
+    { "id": "review", "kind": "event", "date": "2027-01-20", "hour": 9, "length": 1.5, "weekly": false },
+    { "id": "econometrics", "kind": "event", "date": "2027-01-21", "hour": 9, "length": 2, "weekly": true },
+    { "id": "lunch", "kind": "event", "date": "2027-01-22", "hour": 12, "length": 1.5, "weekly": false },
+    { "id": "dinner", "kind": "event", "date": "2027-01-23", "hour": 19, "length": 2, "weekly": false },
+    { "id": "upper", "kind": "sport", "date": "2027-01-18", "hour": 18, "length": 1, "weekly": true },
+    { "id": "run", "kind": "sport", "date": "2027-01-20", "hour": 18, "length": 1, "weekly": true },
+    { "id": "legs", "kind": "sport", "date": "2027-01-22", "hour": 18, "length": 1, "weekly": true }
+  ],
+  "grades": {
+    "id": "year3",
+    "children": [
+      { "id": "sem5", "children": [
+        { "id": "methods", "children": [
+          { "id": "statistics", "grades": [{ "id": "midterm", "value": 14.5 }, { "id": "homework", "value": 16 }] },
+          { "id": "econometrics", "grades": [{ "id": "continuous", "value": 12 }, { "id": "final", "value": 13.5 }] }
+        ] },
+        { "id": "social", "children": [
+          { "id": "sociology", "grades": [{ "id": "talk", "value": 15 }, { "id": "essay", "value": 13 }] }
+        ] }
+      ] },
+      { "id": "sem6", "children": [
+        { "id": "research", "children": [
+          { "id": "thesisSeminar", "grades": [{ "id": "progress", "value": 15.5 }] }
+        ] }
+      ] }
+    ]
+  }
+}

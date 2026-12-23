@@ -1,0 +1,47 @@
+{
+  "ui": {
+    "nav": { "main": "Menu principal", "demo": "Démo", "forum": "Forum", "support": "Support", "download": "Téléchargement", "sections": "Pages de la démo", "language": "Langue", "skip": "Aller au contenu", "home": "Agenda", "tasks": "Tâches", "projects": "Projets", "sport": "Sport", "notes": "Notes", "modules": "Modules" },
+    "tagline": "L’agenda modulable",
+    "home": {
+      "title": "Un agenda qui s’agrandit module par module",
+      "intro": "Rek réunit vos rendez-vous, vos tâches et vos projets. Ajoutez le sport ou les notes scolaires si vous en avez besoin, et masquez-les quand vous voulez.",
+      "sample": "Démonstration avec des données d’exemple. Vos essais restent dans ce navigateur.",
+      "reset": "Réinitialiser la démo", "toPlan": "À planifier", "allPlanned": "Toutes les tâches ouvertes ont un horaire.",
+      "hint": "Sélectionnez une tâche à planifier, puis un créneau libre.", "choose": "Choisissez un créneau pour « {task} ».", "planned": "« {task} » est planifiée {date} à {time}.", "slot": "Planifier {date} à {time}",
+      "day": "Jour", "week": "Semaine", "month": "Mois", "view": "Vue", "prev": "Période précédente", "next": "Période suivante", "items": "{date}, éléments : {n}",
+      "explore": "Découvrir chaque partie"
+    },
+    "tasks": { "title": "Chaque tâche a un projet et un état", "intro": "À faire, En cours, Terminé : trois états suffisent pour savoir où vous en êtes. Une tâche peut aussi recevoir un horaire et apparaître dans les vues jour et semaine.", "all": "Tous les projets", "filter": "Filtrer par projet", "todo": "À faire", "doing": "En cours", "done": "Terminé", "start": "Commencer", "finish": "Terminer", "reopen": "Rouvrir", "empty": "Aucune tâche ici.", "when": "{date} à {time}", "short": "Des tâches par projet, avec trois états." },
+    "projects": { "title": "Un report se voit, il n’efface pas la date prévue", "intro": "Chaque projet va de sa date de début à sa date de fin estimée. Quand il prend du retard, Rek prolonge la barre et garde la fin initiale en repère.", "delay": "Reporter d’une semaine", "undo": "Annuler le report", "onTime": "Du {start} au {end}, comme prévu", "late": "Du {start} au {end}, soit {n} jours après la fin initiale du {initial}", "short": "Du début à la fin estimée, reports compris." },
+    "sport": { "title": "Le programme en détail, l’agenda en deux mots", "intro": "Le module Sport garde vos exercices, séries et temps de repos. Dans l’agenda, seul le type d’entraînement s’affiche.", "session": "Séance", "inAgenda": "Dans l’agenda, {day}", "short": "Vos programmes détaillés, un agenda lisible." },
+    "notes": { "title": "Vos notes scolaires, rangées comme vos études", "intro": "Année, semestre, unité, matière : le module Notes scolaires s’organise en arborescence, avec plusieurs niveaux. Dépliez une branche pour retrouver une note, repliez le reste.", "short": "Une arborescence à plusieurs niveaux." },
+    "modules": { "title": "Masquer un module ne supprime rien", "intro": "Désactivez un module : il disparaît des menus, ses données restent. Réactivez-le et tout revient à sa place.", "agenda": "Agenda", "agendaText": "Vues jour, semaine et mois.", "core": "Tâches et projets", "coreText": "États, horaires, dates de fin et reports.", "sport": "Sport", "sportText": "Programmes détaillés et types d’entraînement dans l’agenda.", "notes": "Notes scolaires", "notesText": "Une arborescence à plusieurs niveaux.", "always": "Toujours là", "on": "Activé", "off": "Masqué", "sessions": "{n} séances", "grades": "{n} notes", "kept": "{what} conservées", "hidden": "Le module {module} est masqué. Ses données sont conservées.", "enable": "Réactiver" },
+    "forum": { "title": "Forum", "intro": "Posez vos questions, partagez votre organisation et proposez des idées pour Rek.", "notice": "Forum de démonstration : les discussions sont des exemples, et vos messages ne sont visibles que dans ce navigateur.", "search": "Rechercher une discussion", "all": "Toutes", "category": "Catégorie", "help": "Entraide", "ideas": "Idées", "tips": "Astuces", "new": "Nouvelle discussion", "name": "Votre pseudo", "subject": "Titre", "message": "Message", "publish": "Ajouter la discussion", "reply": "Votre réponse", "send": "Ajouter la réponse", "replies": "Réponses : {n}", "none": "Aucune discussion ne correspond.", "back": "Toutes les discussions", "missing": "Cette discussion n’existe pas dans ce navigateur." },
+    "support": { "title": "Support", "intro": "Trouvez une réponse rapide ou préparez une demande.", "faq": "Questions fréquentes", "search": "Rechercher dans les questions", "none": "Aucune réponse ne correspond. Essayez un autre mot.", "form": "Préparer une demande", "notice": "Version de démonstration : la demande est gardée dans ce navigateur, elle n’est envoyée à personne.", "topic": "Sujet", "topics": ["Agenda et tâches", "Projets", "Modules", "Autre"], "details": "Décrivez le problème", "save": "Enregistrer la demande", "saved": "Demande enregistrée dans ce navigateur.", "mine": "Vos demandes", "remove": "Supprimer" },
+    "download": { "title": "Télécharger Rek", "intro": "L’application Rek pourra être téléchargée depuis cette page.", "unavailable": "Indisponible pour l’instant", "text": "Le téléchargement n’est pas encore ouvert. En attendant, vous pouvez essayer la démo dans votre navigateur." },
+    "notFound": { "title": "Cette page n’existe pas", "back": "Revenir à la démo" }
+  },
+  "demo": {
+    "projects": { "thesis": "Mémoire", "portfolio": "Portfolio", "move": "Déménagement" },
+    "tasks": { "intro": "Rédiger l’introduction", "interviews": "Analyser les entretiens", "chapter2": "Relire le chapitre 2", "photos": "Trier les photos", "mockup": "Maquette de l’accueil", "cases": "Écrire les études de cas", "movers": "Comparer les déménageurs", "power": "Résilier l’électricité" },
+    "events": { "stats": "Cours de statistiques", "seminar": "Séminaire", "dentist": "Dentiste", "review": "Point mémoire", "econometrics": "TD d’économétrie", "lunch": "Déjeuner avec Inès", "dinner": "Dîner chez Paul", "upper": "Haut du corps", "run": "Course", "legs": "Jambes" },
+    "workouts": {
+      "upper": [["Développé couché", "4 × 8, repos 2 min"], ["Tirage horizontal", "4 × 10, repos 90 s"], ["Développé militaire", "3 × 10, repos 90 s"], ["Tractions", "3 × 6, repos 2 min"], ["Gainage", "3 × 45 s, repos 45 s"]],
+      "run": [["Échauffement", "10 min en footing"], ["Fractionné", "8 × 400 m, repos 1 min 30"], ["Allure souple", "10 min"], ["Retour au calme", "5 min de marche"], ["Étirements", "5 min"]],
+      "legs": [["Squat", "4 × 8, repos 2 min 30"], ["Soulevé de terre roumain", "3 × 10, repos 2 min"], ["Fentes marchées", "3 × 12 par jambe, repos 90 s"], ["Leg curl", "3 × 12, repos 1 min"], ["Mollets debout", "4 × 15, repos 45 s"]]
+    },
+    "grades": { "year3": "Licence 3", "sem5": "Semestre 5", "sem6": "Semestre 6", "methods": "Méthodes quantitatives", "social": "Sciences sociales", "research": "Recherche", "statistics": "Statistiques", "econometrics": "Économétrie", "sociology": "Sociologie du travail", "thesisSeminar": "Séminaire de mémoire", "midterm": "Partiel", "homework": "Devoir maison", "continuous": "Contrôle continu", "final": "Examen final", "talk": "Exposé", "essay": "Dissertation", "progress": "Note d’étape" },
+    "threads": [
+      { "id": "hide-sport", "category": "help", "author": "Lina", "date": "2027-01-18", "title": "Masquer Sport pendant une blessure ?", "body": "Je ne m’entraîne pas pendant un mois. Si je masque le module, est-ce que je perds mes programmes ?", "replies": [{ "author": "Tomás", "date": "2027-01-18", "body": "Non, il disparaît de l’agenda mais tes programmes restent. Tu le réactives depuis la page Modules." }, { "author": "Lina", "date": "2027-01-19", "body": "Parfait, merci !" }] },
+      { "id": "week-planning", "category": "tips", "author": "Malik", "date": "2027-01-17", "title": "Ma routine du dimanche soir", "body": "Je passe en vue semaine, je prends les tâches À faire et je leur donne chacune un créneau. Dix minutes, et la semaine est claire.", "replies": [{ "author": "Emma", "date": "2027-01-18", "body": "Je fais pareil, mais je laisse le vendredi après-midi vide pour les imprévus." }] },
+      { "id": "budget-module", "category": "ideas", "author": "Emma", "date": "2027-01-15", "title": "Un module Budget ?", "body": "J’aimerais suivre mes dépenses à côté de l’agenda, dans un module que je pourrais masquer.", "replies": [] }
+    ],
+    "faq": [
+      { "q": "Comment planifier une tâche ?", "a": "Sur la page Agenda, sélectionnez une tâche dans « À planifier », puis cliquez sur un créneau libre de la vue jour ou semaine." },
+      { "q": "Que deviennent mes données si je masque un module ?", "a": "Elles sont conservées. Le module disparaît des menus et tout revient quand vous le réactivez." },
+      { "q": "Comment signaler qu’un projet prend du retard ?", "a": "Sur la page Projets, choisissez « Reporter d’une semaine ». La fin estimée avance et la fin initiale reste visible." },
+      { "q": "Pourquoi l’agenda n’affiche-t-il pas mes exercices ?", "a": "Il n’affiche que le type d’entraînement pour rester lisible. Le programme complet est dans la page Sport." },
+      { "q": "Comment revenir aux données de départ ?", "a": "Utilisez « Réinitialiser la démo » sous l’agenda. Vos messages du forum et vos demandes ne sont pas effacés." }
+    ]
+  }
+}

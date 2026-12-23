@@ -1,0 +1,47 @@
+{
+  "ui": {
+    "nav": { "main": "Main menu", "demo": "Demo", "forum": "Forum", "support": "Support", "download": "Download", "sections": "Demo pages", "language": "Language", "skip": "Skip to content", "home": "Calendar", "tasks": "Tasks", "projects": "Projects", "sport": "Sport", "notes": "Grades", "modules": "Modules" },
+    "tagline": "The modular planner",
+    "home": {
+      "title": "A planner that grows module by module",
+      "intro": "Rek brings your appointments, tasks and projects together. Add sport or school grades if you need them, and hide them whenever you like.",
+      "sample": "Demo with sample data. Your changes stay in this browser.",
+      "reset": "Reset the demo", "toPlan": "To schedule", "allPlanned": "Every open task has a time slot.",
+      "hint": "Select a task to schedule, then a free slot.", "choose": "Choose a slot for “{task}”.", "planned": "“{task}” is scheduled for {date} at {time}.", "slot": "Schedule on {date} at {time}",
+      "day": "Day", "week": "Week", "month": "Month", "view": "View", "prev": "Previous period", "next": "Next period", "items": "{date}, items: {n}",
+      "explore": "Explore each part"
+    },
+    "tasks": { "title": "Every task has a project and a status", "intro": "To do, In progress, Done: three statuses are enough to know where you stand. A task can also have a time slot and appear in the day and week views.", "all": "All projects", "filter": "Filter by project", "todo": "To do", "doing": "In progress", "done": "Done", "start": "Start", "finish": "Finish", "reopen": "Reopen", "empty": "No tasks here.", "when": "{date} at {time}", "short": "Tasks by project, with three statuses." },
+    "projects": { "title": "A delay shows, and the planned date stays", "intro": "Each project runs from its start date to its estimated end date. When it falls behind, Rek extends the bar and keeps the original end as a marker.", "delay": "Delay by one week", "undo": "Undo the delay", "onTime": "{start} to {end}, as planned", "late": "{start} to {end}, {n} days after the original end on {initial}", "short": "From start to estimated end, delays included." },
+    "sport": { "title": "The full programme, a two-word calendar entry", "intro": "The Sport module keeps your exercises, sets and rest times. The calendar only shows the type of workout.", "session": "Session", "inAgenda": "In the calendar, {day}", "short": "Detailed programmes, a readable calendar." },
+    "notes": { "title": "Your grades, organised like your studies", "intro": "Year, semester, unit, subject: the School grades module is a tree with several levels. Open a branch to find a grade, and fold away the rest.", "short": "A tree with several levels." },
+    "modules": { "title": "Hiding a module deletes nothing", "intro": "Turn a module off: it disappears from the menus, but its data stays. Turn it back on and everything returns to its place.", "agenda": "Calendar", "agendaText": "Day, week and month views.", "core": "Tasks and projects", "coreText": "Statuses, time slots, end dates and delays.", "sport": "Sport", "sportText": "Detailed programmes, and workout types in the calendar.", "notes": "School grades", "notesText": "A tree with several levels.", "always": "Always there", "on": "On", "off": "Hidden", "sessions": "{n} sessions", "grades": "{n} grades", "kept": "{what} kept", "hidden": "The {module} module is hidden. Its data is kept.", "enable": "Turn back on" },
+    "forum": { "title": "Forum", "intro": "Ask questions, share how you organise things and suggest ideas for Rek.", "notice": "Demo forum: the discussions are examples, and your messages are only visible in this browser.", "search": "Search discussions", "all": "All", "category": "Category", "help": "Help", "ideas": "Ideas", "tips": "Tips", "new": "New discussion", "name": "Your nickname", "subject": "Title", "message": "Message", "publish": "Add discussion", "reply": "Your reply", "send": "Add reply", "replies": "Replies: {n}", "none": "No discussion matches.", "back": "All discussions", "missing": "This discussion does not exist in this browser." },
+    "support": { "title": "Support", "intro": "Find a quick answer or prepare a request.", "faq": "Frequently asked questions", "search": "Search the questions", "none": "No answer matches. Try another word.", "form": "Prepare a request", "notice": "Demo version: the request is kept in this browser and is not sent to anyone.", "topic": "Topic", "topics": ["Calendar and tasks", "Projects", "Modules", "Other"], "details": "Describe the problem", "save": "Save request", "saved": "Request saved in this browser.", "mine": "Your requests", "remove": "Delete" },
+    "download": { "title": "Download Rek", "intro": "You will be able to download the Rek app from this page.", "unavailable": "Unavailable for now", "text": "Downloads are not open yet. In the meantime, you can try the demo in your browser." },
+    "notFound": { "title": "This page does not exist", "back": "Back to the demo" }
+  },
+  "demo": {
+    "projects": { "thesis": "Dissertation", "portfolio": "Portfolio", "move": "Moving house" },
+    "tasks": { "intro": "Write the introduction", "interviews": "Analyse the interviews", "chapter2": "Proofread chapter 2", "photos": "Sort the photos", "mockup": "Home page mock-up", "cases": "Write the case studies", "movers": "Compare moving firms", "power": "Cancel the electricity" },
+    "events": { "stats": "Statistics lecture", "seminar": "Seminar", "dentist": "Dentist", "review": "Thesis review", "econometrics": "Econometrics class", "lunch": "Lunch with Inès", "dinner": "Dinner at Paul’s", "upper": "Upper body", "run": "Running", "legs": "Legs" },
+    "workouts": {
+      "upper": [["Bench press", "4 × 8, rest 2 min"], ["Seated row", "4 × 10, rest 90 s"], ["Overhead press", "3 × 10, rest 90 s"], ["Pull-ups", "3 × 6, rest 2 min"], ["Plank", "3 × 45 s, rest 45 s"]],
+      "run": [["Warm-up", "10 min easy jog"], ["Intervals", "8 × 400 m, rest 1 min 30"], ["Easy pace", "10 min"], ["Cool-down", "5 min walk"], ["Stretching", "5 min"]],
+      "legs": [["Squat", "4 × 8, rest 2 min 30"], ["Romanian deadlift", "3 × 10, rest 2 min"], ["Walking lunges", "3 × 12 per leg, rest 90 s"], ["Leg curl", "3 × 12, rest 1 min"], ["Standing calf raises", "4 × 15, rest 45 s"]]
+    },
+    "grades": { "year3": "Third year", "sem5": "Semester 5", "sem6": "Semester 6", "methods": "Quantitative methods", "social": "Social sciences", "research": "Research", "statistics": "Statistics", "econometrics": "Econometrics", "sociology": "Sociology of work", "thesisSeminar": "Dissertation seminar", "midterm": "Midterm", "homework": "Homework", "continuous": "Coursework", "final": "Final exam", "talk": "Presentation", "essay": "Essay", "progress": "Progress grade" },
+    "threads": [
+      { "id": "hide-sport", "category": "help", "author": "Lina", "date": "2027-01-18", "title": "Hiding Sport while injured?", "body": "I am not training for a month. If I hide the module, do I lose my programmes?", "replies": [{ "author": "Tomás", "date": "2027-01-18", "body": "No, it leaves the calendar but your programmes stay. You can turn it back on from the Modules page." }, { "author": "Lina", "date": "2027-01-19", "body": "Perfect, thanks!" }] },
+      { "id": "week-planning", "category": "tips", "author": "Malik", "date": "2027-01-17", "title": "My Sunday evening routine", "body": "I open the week view, take my To do tasks and give each one a slot. Ten minutes and the week is clear.", "replies": [{ "author": "Emma", "date": "2027-01-18", "body": "Same here, but I keep Friday afternoon empty for surprises." }] },
+      { "id": "budget-module", "category": "ideas", "author": "Emma", "date": "2027-01-15", "title": "A Budget module?", "body": "I would like to track my spending next to the calendar, in a module I could hide.", "replies": [] }
+    ],
+    "faq": [
+      { "q": "How do I schedule a task?", "a": "On the Calendar page, select a task under “To schedule”, then click a free slot in the day or week view." },
+      { "q": "What happens to my data if I hide a module?", "a": "It is kept. The module disappears from the menus and everything returns when you turn it back on." },
+      { "q": "How do I record that a project is running late?", "a": "On the Projects page, choose “Delay by one week”. The estimated end moves and the original end stays visible." },
+      { "q": "Why doesn’t the calendar show my exercises?", "a": "It only shows the type of workout so that it stays readable. The full programme is on the Sport page." },
+      { "q": "How do I get the original data back?", "a": "Use “Reset the demo” below the calendar. Your forum messages and requests are not deleted." }
+    ]
+  }
+}
